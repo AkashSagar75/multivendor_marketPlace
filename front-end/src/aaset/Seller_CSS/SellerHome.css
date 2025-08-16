@@ -1,0 +1,85 @@
+.headcards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 16px;
+    justify-content: center;
+  }
+
+  .headcards > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Card styles */
+  .headcards > div {
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    flex: 1 1 100%; /* Default to full width */
+    min-width: 250px;
+    height: 20vh;
+  }
+  
+  /* Responsive widths */
+  @media (min-width: 576px) {
+    .headcards > div {
+      flex: 1 1 calc(50% - 20px); /* 2 per row on small screens */
+    }
+  }
+  
+  @media (min-width: 768px) {
+    .headcards > div {
+      flex: 1 1 calc(33.333% - 20px); /* 3 per row on medium screens and up */
+    }
+  }
+  
+  .headcards h1 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+  }
+  .analsy {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 16px;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .containe {
+    flex: 1 1 100%;
+    min-height: 150px;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+  }
+  
+  /* Pie chart container */
+  .piechart {
+    flex: 1 1 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+  }
+  
+  /* Adjust chart size on larger screens */
+  @media (min-width: 600px) {
+    .analsy {
+      flex-wrap: nowrap;
+    }
+  
+    .containe, .piechart {
+      flex: 1 1 50%;
+    }
+  
+    .piechart {
+      justify-content: flex-start;
+    }
+  }
+  
+  

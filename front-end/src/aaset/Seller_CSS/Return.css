@@ -1,0 +1,169 @@
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+}
+.filter_part {
+  display: flex;
+    
+  
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.search_part input[type="search"] {
+  width:auto;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search_part input[type="search"]:focus {
+  border-color: #007bff;
+}
+
+.filter_navigate {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter_navigate h2 {
+  font-size: 1rem;
+  width: 100px;
+  padding: 8px 14px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter_navigate h2:hover {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+/* Responsive for tablets and mobile */
+@media (max-width: 768px) {
+  .filter_navigate h2 {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .filter_part {
+    padding: 0.8rem;
+  }
+
+  .filter_navigate {
+    justify-content: center;
+  }
+
+  .search_part input[type="search"] {
+    font-size: 0.95rem;
+  }
+}
+
+.return_table_container {
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 8px;
+  margin-top: 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Table styles */
+.return_table_wrapper {
+  overflow-x: auto;
+}
+
+.return_table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+.return_table thead {
+  background-color: #f1f1f1;
+}
+
+.return_table th,
+.return_table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.return_table th {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Status styling */
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  text-transform: capitalize;
+}
+
+.status.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status.approved {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status.rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Button styling */
+.btn-view {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-view:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .return_table_container {
+    padding: 0.8rem;
+  }
+
+  .return_table th,
+  .return_table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .btn-view {
+    padding: 5px 10px;
+  }
+}
+
+
+ /*Refund page */
+
+ 

@@ -1,0 +1,75 @@
+ /* Navbar container */
+.sellernavbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  
+  top: 0;
+  z-index: 100;
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+.login-link{
+  color: black;
+}
+/* Search input section */
+.search_part input {
+  padding: 8px 14px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 400px;
+  max-width: 100%;
+  transition: width 0.3s ease;
+}
+
+/* Icons list container */
+.Sellers_links ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.Sellers_links li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 27px;
+  color: #333;
+  cursor: pointer;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .sellernavbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .Sellers_links ul {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .search_part input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .Sellers_links ul {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .Sellers_links li {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,233 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.search-bar {
+    padding: 10px 16px;
+    width: 100%;
+    max-width: 400px;
+    font-size: 16px;
+    margin: 20px auto;
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+
+  .search-bar-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Dropdown */
+  .category select {
+    padding: 10px 14px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    min-width: 150px;
+    flex-shrink: 0;
+  }
+  
+  /* Search Input */
+  .search-input {
+    padding: 10px 14px;
+    font-size: 16px;
+    flex: 1;
+    min-width: 180px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  /* Button */
+  .search-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  
+  .search-button:hover {
+    background-color: #218838;
+  }
+  
+  /* Mobile responsive */
+  @media (max-width: 600px) {
+    .search-bar-container {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  
+    .category select,
+    .search-input,
+    .search-button {
+      width: 100%;
+    }
+  }
+  /* Main layout with sidebar and products */
+.main-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  /* Sidebar category list */
+  .category-department {
+    flex: 1 1 200px;
+    max-width: 250px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 15px;
+  }
+  
+  .category-department ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .category-department li {
+    padding: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .category-department li:hover {
+    background-color: #e9ecef;
+  }
+  
+  /* Divider (if needed) */
+  .divider {
+    display: none;
+  }
+  
+  /* Product items container */
+  .products-items {
+    flex: 3 1 600px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  /* Product Card */
+  .card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 250px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+  
+  .card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  .card-body {
+    padding: 10px;
+  }
+  
+  .card-body p {
+    margin: 0;
+  }
+  
+  /* Responsive for smaller screens */
+  @media (max-width: 768px) {
+    .main-section {
+      flex-direction: column;
+    }
+  
+    .category-department {
+      max-width: 100%;
+    }
+  
+    .products-items {
+      justify-content: center;
+    }
+  
+    .divider {
+      display: block;
+      margin: 10px 0;
+    }
+  }
+  
+  .popup-box {
+    position: absolute;
+    bottom: -100px; /* hidden initially */
+    left: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 10px;
+    text-align: center;
+    transition: bottom 0.5s ease-in-out; /* slower & smoother */
+    z-index: 10;
+  }
+  
+  .card:hover .popup-box {
+    bottom: 0; /* slide up on hover */
+  }
+  .card {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .popup-box {
+    position: absolute;
+    bottom: -100px; /* hidden initially */
+    left: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 10px;
+    text-align: center;
+    transition: bottom 0.3s ease;
+    z-index: 10;
+  }
+  
+  .card:hover .popup-box {
+    bottom: 0; /* slide up on hover */
+  }
+  
+  .popup-btn {
+    
+  background-color:white;
+    border: none;
+    margin: 5px;
+    padding: 8px 12px;
+    border-radius:50%;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .popup-btn:hover {
+     
+    border-radius: 50%;
+    font-size: 1rem;
+     background-color: #bdec83;;
+    
+     
+  }
+  
